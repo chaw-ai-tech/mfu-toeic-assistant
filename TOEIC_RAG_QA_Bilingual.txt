@@ -1,0 +1,68 @@
+=========================================
+[Topic: Arrival Time and Registration]
+Q: ควรมาถึงสถานที่สอบก่อนกี่นาที? / How many minutes before the test should test takers arrive?
+A (TH): ผู้เข้าสอบต้องมาถึงสถานที่สอบก่อนเวลาอย่างน้อย 60 นาที (หรือ 1 ชั่วโมง) และจุดลงทะเบียนจะปิดก่อนเวลาสอบ 15 นาที
+A (EN): Test takers must arrive at least 60 minutes (or 1 hour) before the test time and registration closes 15 minutes before the test.
+=========================================
+[Topic: Items to Bring on Test Day (Golden Rule)]
+Q: สิ่งที่ต้องเตรียมมาในวันเข้าสอบ TOEIC มีอะไรบ้าง? ต้องเตรียมเงินสดมาเท่าไหร่? / What items do I need to bring on test day? How much cash?
+A (TH): สิ่งที่ต้องเตรียมมาในวันเข้าสอบมีดังนี้:
+1. เอกสารยืนยันตัวตนฉบับจริง (บัตรประชาชน หรือ ใบขับขี่ หรือ พาสปอร์ต)
+2. เงินสด 50 บาท (สำหรับชำระค่าจัดส่งผลสอบทาง EMS เท่านั้น)
+*หมายเหตุ: ไม่ต้องเตรียมเครื่องเขียน (ปากกา ดินสอ ยางลบ) มาเอง ทางศูนย์สอบมีเตรียมไว้ให้ทุกคน
+A (EN): You must bring: 1. Original Valid ID, Driver's License, or Passport 2. 50 Baht in cash (for the EMS score delivery fee). *Note: No need to bring stationery, the test center provides it.
+=========================================
+[Topic: Required ID - Foreign Nationals Special]
+Q: ชาวต่างชาติใช้เอกสารอะไรเพิ่มเติม? / Additional documents for Foreign Nationals?
+A (TH): พาสปอร์ตฉบับจริง พร้อมกับ บัตรนักศึกษา หรือ ใบอนุญาตทำงาน (Work Permit แบบเล่ม, สมาร์ทการ์ด หรือแอปฯ)
+A (EN): Original Valid Passport AND Student ID OR Valid Work Permit (Physical, Smart Card, or App).
+=========================================
+[Topic: Prohibited Items]
+Q: ห้ามนำสิ่งของใดเข้าห้องสอบ? / What items are prohibited?
+A (TH): ห้ามนำอุปกรณ์อิเล็กทรอนิกส์ (มือถือ, นาฬิกา, หูฟัง), กระเป๋า, หนังสือ, เครื่องเขียนส่วนตัว, ยา, กุญแจ, และน้ำดื่ม เข้าห้องสอบ
+A (EN): Electronic devices (phones, watches, earphones), bags, books, personal stationery, medicine, keys, and water are strictly prohibited.
+=========================================
+[Topic: Re-testing Lapse Dates]
+Q: สอบซ้ำต้องเว้นกี่วัน? / What is the lapse date for re-testing?
+A (TH): คนไทยและต่างชาติที่มีวีซ่า: เว้น 5 วันปฏิทิน / ต่างชาติไม่มีใบอนุญาตทำงาน: เว้น 14 วันปฏิทิน หากสอบก่อนกำหนดผลเป็นโมฆะ
+A (EN): Thais & Foreigners with permit: wait 5 calendar days. Foreigners without permit: wait 14 calendar days.
+=========================================
+[Topic: Score Validity & MFU Exemption]
+Q: ผลสอบมีอายุกี่ปี? นักศึกษามหาวิทยาลัยแม่ฟ้าหลวง (มฟล.) ที่จะสำเร็จการศึกษา สามารถเข้าสอบ TOEIC เพื่อนำผลคะแนนไปใช้แทนการสอบในรายวิชาภาษาอังกฤษ ได้หรือไม่? / Score validity and MFU exemption?
+A (TH): ผลสอบอายุ 2 ปี นักศึกษา มหาวิทยาลัยแม่ฟ้าหลวง (มฟล.) ใช้คะแนน 785 ขึ้นไป แทนการสอบ Communicative English ได้
+A (EN): Valid for 2 years. MFU students with 785+ can substitute the Communicative English exam.
+=========================================
+[Topic: Taking Photos at Test Site]
+Q: ต้องเตรียมรูปถ่ายมาเองไหม? / Do I need to bring a photo?
+A (TH): ไม่ต้องเตรียมรูปถ่ายมาเอง เจ้าหน้าที่จะถ่ายภาพผู้เข้าสอบ ณ จุดลงทะเบียนก่อนเข้าห้องสอบ
+A (EN): No, you do not need to bring a photo. Staff will take your photo at the registration point before entering the test room.
+=========================================
+[Topic: Score Report Formats]
+Q: แบบฟอร์มรายงานผลเป็นแบบใด? / What format is the TOEIC score report in?
+A (TH): ใบรายงานผลมี 2 แบบคือ:
+1. นักศึกษามหาวิทยาลัยแม่ฟ้าหลวง (มฟล.): ใบรายงานผลจะมีข้อมูลคะแนนแต่จะ "ไม่มีรูปภาพ"
+2. บุคคลทั่วไป: ใบรายงานผลจะมีข้อมูลคะแนนและ "มีรูปภาพของผู้เข้าสอบ" ชัดเจน
+A (EN): There are 2 formats:
+1. MFU Students: The report contains score information but "no photo".
+2. General Public: The report contains score information and a "clear photo of the examinee".
+=========================================
+[Topic: Dress Code]
+Q: แต่งกายชุดแบบใด? / What is the dress code?
+A (TH): ต้องแต่งกายด้วย "ชุดสุภาพ"
+A (EN): Must wear "Polite Attire" or "Smart Casual".
+=========================================
+[Topic: Refund Policy]
+Q: ขอคืนเงินได้หรือไม่? เมื่อชำระเงินค่าสมัครสอบแล้ว ไม่มาสอบตามกำหนด สามารถขอเงินค่าสมัครสอบคืนได้หรือไม่? / Can I request a refund?
+A (TH): ไม่สามารถขอคืนเงินได้ทุกกรณี
+A (EN): No. It is non-refundable in all cases.
+=========================================
+[Topic: Registration Channels]
+Q: สมัครสอบผ่านช่องทางใด? / Registration channels?
+A (TH): สมัครผ่านเว็บไซต์ https://toeic.mfu.ac.th เท่านั้น
+A (EN): Register only through the official website at https://toeic.mfu.ac.th
+=========================================
+[Topic: MFU Student Test Categories]
+Q: นักศึกษามหาวิทยาลัยแม่ฟ้าหลวง (มฟล.) เลือกสอบประเภทใดได้บ้าง? / Which categories can MFU students choose?
+A (TH): เลือกได้ 2 ประเภท: 1. ประเภทนักศึกษามหาวิทยาลัยแม่ฟ้าหลวง (มฟล.) หรือ 2. ประเภทบุคคลทั่วไป
+A (EN): 1. MFU Student category or 2. Personal/General Public category.
+=========================================
